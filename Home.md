@@ -1,4 +1,3 @@
-# **Home**
 Welcome to the project_name wiki!
 # Team Members
 | Name  | CCID | Email |
