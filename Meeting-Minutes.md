@@ -1,2 +1,2 @@
-[Feb7.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14204028/Meeting1.docx)
-[Feb10.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14231215/Feb10.docx)
+* [Feb7.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14204028/Meeting1.docx)
+* [Feb10.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14231215/Feb10.docx)
