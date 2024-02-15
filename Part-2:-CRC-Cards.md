@@ -23,14 +23,14 @@
 ### QR
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-|  the address the QR code will take user to | |
-| type of encoding | |
+| Keeps track of the address the QR code will take user to | |
+| Keeps track of the type of encoding | |
 
 ### QrcodeDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 |  Contains all newly created and reused QR codes | QR |
-| delete the QR code |  |
+| Deletes the QR code |  |
 
 ### Qrcodeconnector
 | Responsibilities  | Collaborators |
@@ -117,7 +117,7 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Create a new Attendee List for each specific event | Attendee  |
-| updates/edit Attendee List |  |
+| Updates/edit Attendee List |  |
 | Status update for each Attendee | AttendeeListConnector |
 
 ### AttendeeListConnector
@@ -177,7 +177,7 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Tracks Geolocation of user |  |
-| verify Location |  |
+| Verify Location |  |
 
 ### ShareQRcodeActivity
 | Responsibilities  | Collaborators |
@@ -189,14 +189,14 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Displays QRCode to be scanned by users | QrcodeDB |
-| checks the users into the conference | QR |
+| Checks the users into the conference | QR |
 
 ## Administrator
 
 ### Attendee
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| device ID attached to each administrator |  |
+| Keeps a device ID attached to each administrator |  |
 
 
 
