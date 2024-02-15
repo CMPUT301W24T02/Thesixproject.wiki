@@ -213,6 +213,14 @@
 | ------------- | ------------- |
 | Keeps Admin devices ID for authentication |  |
 
+### DisplayEventsActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Display Events that are in the Database | EventDetailsDB |
+| | EventDetailsAdapter |
+
+
+
 
 
 
