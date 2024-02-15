@@ -1,5 +1,8 @@
 ### Part 2 Backlog
 
+### story points:1, 2, 3, 4, 5
+### risk level: low, medium, high
+
 ## Organizer:
 * US 01.01.01 As an organizer, I want to create a new event and generate a unique QR code for attendee check-ins.
 
