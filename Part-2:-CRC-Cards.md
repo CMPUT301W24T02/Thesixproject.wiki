@@ -156,6 +156,7 @@
 | Brings to EditImageActivity | |
 
 ###ProfileDB
+| Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Keep all uploaded Profile pictures with respect to device id | EditProfileActivity  |
 
