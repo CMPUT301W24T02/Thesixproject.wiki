@@ -155,10 +155,10 @@
 | Disable Geolocation tracking | |
 | Brings to EditImageActivity | |
 
-###ProfileDB
+### ProfileDB
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
-| Keep all uploaded Profile pictures with respect to device id | EditProfileActivity  |
+| Keep all uploaded Profile pictures concerning device id | EditProfileActivity  |
 
 ### EditImageActivity
 | Responsibilities  | Collaborators |
