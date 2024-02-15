@@ -155,6 +155,10 @@
 | Disable Geolocation tracking | |
 | Brings to EditImageActivity | |
 
+###ProfileDB
+| ------------- | ------------- |
+| Keep all uploaded Profile pictures with respect to device id | EditProfileActivity  |
+
 ### EditImageActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -203,7 +207,7 @@
 
 ## Administrator
 
-### Attendee
+### Administrator
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Keeps a device ID attached to each administrator |  |
@@ -217,7 +221,29 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Display Events that are in the Database | EventDetailsDB |
-| | EventDetailsAdapter |
+| Remove Events in the DB| EventDetailsAdapter |
+
+### DisplayImagesAdminActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Display images that are in the Database | ImageDB |
+| Remove images in the DB| ImageAdapter |
+
+### ProfileConnector
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Connects to ProfileDB | ProfileDB |
+
+### ProfileImageAdapter
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Makes a view for each Profile Image in the List | ProfileDB |
+
+### DisplayProfileAdminActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Display Profile images that are in the Database | ProfileDB |
+| Remove profile images in the DB| ProfileImageAdapter |
 
 
 
