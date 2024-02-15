@@ -68,6 +68,11 @@
 | Views announcements made by organizers| Announcements DB |
 | | AnnouncementListAdapter |
 
+### OrganizerdevicesDB
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Keeps organizers devices ID for authentication |  |
+
 ### EventDetails
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -136,6 +141,11 @@
 | Views announcements recently made by organizers | AnnouncementsDB |
 |  | AnnouncementListAdapter |
 
+### Attendee State
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Keeps the state of the attendees device once they exit the app |  |
+
 ### ProfileEditScreenActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
@@ -197,6 +207,11 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Keeps a device ID attached to each administrator |  |
+
+### AdmindevicesDB
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Keeps Admin devices ID for authentication |  |
 
 
 
