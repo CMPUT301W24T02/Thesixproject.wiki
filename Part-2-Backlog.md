@@ -1,6 +1,6 @@
 ### Part 2 Backlog
 
-### story points:1, 2, 3, 4, 5
+### story points: 1, 2, 3, 4, 5
 ### risk level: low, medium, high
 
 ## Organizer:
