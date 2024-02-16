@@ -1,4 +1,4 @@
-Welcome to the project_name wiki!
+Welcome to the TheSix wiki!
 # Team Members
 | Name  | CCID | Email |
 | ------------- | ------------- | ------------- |
