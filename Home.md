@@ -8,6 +8,4 @@ Welcome to the TheSix wiki!
 | Jingru Liu | jingru6 | [jingru6@ualberta.ca](mailto:jingru6@ualberta.ca)|
 | Melrita Cyriac | melritac | [melritac@ualberta.ca](mailto:melritac@ualberta.ca)|
 | Zheyu Guo | zg | [zg@ualberta.ca](mailto:zg@ualberta.ca)|
-# Table of Contents
-* [Meeting Minutes](https://github.com/CMPUT301W24T02/Thesixproject/wiki/Meeting-Minutes)
 
