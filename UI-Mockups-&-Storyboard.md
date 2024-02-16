@@ -3,7 +3,7 @@
 
 # UI Mockup Close-up
 ![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/87c1acce-fd85-4549-b978-bddf80ccd0d3)
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/6372db1e-3120-4d97-b0d6-3a37ff9b9d39)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/5b918696-8de7-40c5-bb21-a31ca158e5c0)
 ![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/656cb3db-cced-43e8-85ef-c6fcb59e47fb)
 
 
