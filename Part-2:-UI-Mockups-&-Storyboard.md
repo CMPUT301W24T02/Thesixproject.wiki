@@ -1,4 +1,7 @@
-# Project Part 2: Storyboard
+# UI Mockups
+<img width="1150" alt="Screenshot 2024-02-16 at 2 06 13 AM" src="https://github.com/CMPUT301W24T02/Thesixproject/assets/122312432/530cec11-8811-4b33-bedf-55670fc0b010">
+
+# Storyboard
 
 ## Attendee Storyboard
 
