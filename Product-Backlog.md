@@ -26,6 +26,10 @@ Story size:   3                  Risk level: M
 Story size:   3                  Risk level: M
 * US 01.09.01 (H) As an organizer, I want to see how many times an attendee has checked into an event.
 Story size:   2                  Risk level: L
+* US 01.10.01 (F) As an organizer, I want to see who is signed up to attend my event.
+Story size:   4                  Risk level: M
+* US 01.11.01 (F) As an organizer, I want to OPTIONALLY limit the number of attendees that can sign up for an event.
+Story size:   3                  Risk level: H
 ## Attendee:
 * US 02.01.01 (F) As an attendee, I want to quickly check into an event by scanning the provided QR code.
 Story size:   2                  Risk level: L
@@ -43,6 +47,12 @@ Story size:   1                  Risk level: L
 Story size:   1                  Risk level: L
 * US 02.06.01 (F) As an attendee, I do not want to login to the app. No username, no password.
 Story size:   1                  Risk level: L
+* US 02.07.01 (F) As an attendee, I want to sign up to attend an event from the event details (as in I promise to go).
+Story size:   3                  Risk level: M
+* US 02.08.01 (F) As an attendee, I want to browse event posters/event details of other events.
+Story size:   2                  Risk level: M
+* US 02.09.01 (F) As an attendee, I want to know what events I signed up for currently and in and in the future.
+Story size:   2                  Risk level: M
 ## Both:
 * US 03.02.01 (F) As a user, I want the option to enable or disable geolocation tracking for event verification.
 Story size:   3                  Risk level: M
