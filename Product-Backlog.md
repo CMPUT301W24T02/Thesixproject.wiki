@@ -12,7 +12,7 @@ Story size:   3                  Risk level: M
 Story size:   3                  Risk level: M
 * US 01.02.01 (H) As an organizer, I want to view the list of attendees who have checked in to my event.
 Story size:   1                  Risk level: L
-* US 01.03.01 (H) As an organizer, I want to send notifications to all attendees through the app.
+* US 01.03.01 (F) As an organizer, I want to send notifications to all attendees through the app.
 Story size:   3                  Risk level: M
 * US 01.04.01 (H) As an organizer, I want to upload an event poster to provide visual information to attendees.
 Story size:   2                  Risk level: L
@@ -63,7 +63,7 @@ Story size:   1                  Risk level: L
 Story size:   1                  Risk level: L
 * US 04.03.01 (F) As an administrator, I want to be able to remove images.
 Story size:   1                  Risk level: L
-* US 04.04.01 (F) As an administrator, I want to be able to browse events.
+* US 04.04.01 (H) As an administrator, I want to be able to browse events.
 Story size:   2                  Risk level: L
 * US 04.05.01 (F) As an administrator, I want to be able to browse profiles.
 Story size:   2                  Risk level: M
