@@ -30,7 +30,9 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 |  Contains all newly created and reused QR codes | QR |
-| Deletes the QR code |  |
+|  Retrieving DocumentReference from firebase | |
+| Retrieving oldQRef from firebase |  |
+| Saving the Invite QR code to database |  |
 
 ### Qrcodeconnector
 | Responsibilities  | Collaborators |
