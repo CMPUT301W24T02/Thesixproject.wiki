@@ -13,17 +13,17 @@
 
 ## Organizer Storyboard
 
-<img width="1150" alt="Screenshot 2024-02-16 at 10 50 51 AM" src="https://github.com/CMPUT301W24T02/Thesixproject/assets/122312432/013504ba-c7bc-440c-8e2a-f9ca1d6c5a87">
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/fbfb0f2e-2a22-448a-bdee-30dc92e841da)
 
 
 ## Attendee Storyboard
 
-<img width="1150" alt="Screenshot 2024-02-16 at 10 50 02 AM" src="https://github.com/CMPUT301W24T02/Thesixproject/assets/122312432/04c0aa6f-e44c-4994-83b6-1fb62e58d3ec">
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/abc621c6-2db4-4039-bd4f-9af6d6022101)
 
 
 ## Admin Storyboard
 
-<img width="1150" alt="Screenshot 2024-02-16 at 10 48 09 AM" src="https://github.com/CMPUT301W24T02/Thesixproject/assets/122312432/31cef5e3-1ee0-4529-9649-f4a11c05f9fb">
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/3b0606fd-dded-4d57-95c8-a1ff2ea7f7c1)
 
 
 
