@@ -1,3 +1,9 @@
+## MainActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| If the user is admin redirect to AdminActivity| AdminActivity |
+| If user is an organizer redirect to OrganizerMainActivity|OrganizerMainActivity |
+
 ## Organizer
 
 ### OrganizerClass
@@ -5,26 +11,47 @@
 | ------------- | ------------- |
 | Keeps a generated QR code attached to the organizer  | QRCode  |
 | Keeps an organizer-specific dashboard | QrcodeDB  |
-| Keeps track of a device id specific to Organizer |  |
+| Keeps track of a device ID specific to Organizer |  |
+
+### OrganizerMainActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|Allows them to navigate between EventDetailsAdapter| EventDB |
+|Creation of new QR codes for organizers to use| EventDetailsAdapter |
+| | OrganizerUseNewQrActivity |
+
+### OrganizerUseNewQrActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Allows Organizer to create new QR code| MyQRCode |
+| | QRCodeDB |
 
 ### OrganizerEditActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Edits details related to event| EventDB |
+| | QRCodeDB |
+
+### OrganizerCreateActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+|  allows organizers to create new events or use existing QR codes| EventDB |
+| | QRCodeDB |
 
 ### OrganizerActivity
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Updates Dashboard with guest attendance | AttendeeDB|
 |Creates Toast notifications to send to Attendee List |NotificationActivity |
-|Creates Events with required details | EventClass |
-|Creates Events with required details | EventDB |
+|Creates Events with required details | EventDetails |
+|Creates Events with required details | EventDetailsDB |
 
-### QR
+### MyQRCode
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Keeps track of the address the QR code will take user to | |
 | Keeps track of the type of encoding | |
+| Keeps track of QRcodeImageData | |
 
 ### QrcodeDB
 | Responsibilities  | Collaborators |
@@ -38,6 +65,11 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 |  Connects to QRCode DB | QRCode |
+
+### QrcodeArrayAdapter
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Displaying QRCode in Array list for admin implementation |  |
 
 ### NotificationActivity
 | Responsibilities  | Collaborators |
@@ -111,6 +143,12 @@
 | Populate the listview with Event objects for admin to see| EventDetailsDB |
 | | EventDetailsConnector|
 
+### MapActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| facilitates the display of a map screen within the application| Attendee |
+| | AttendeeListActivity|
+
 ## Attendee
 
 ### Attendee
@@ -131,6 +169,14 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Connects to Attendee List Database | AttendeeListDB  |
+
+### AttendeeListActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| manages the display of a list of attendees within an Android application| AttendeeListDB  |
+| | AttendeeListAdapter |
+| | QRCodeDB |
+| | OrganizerMainActivity |
 
 ### AttendeeListAdapter
 | Responsibilities  | Collaborators |
@@ -219,6 +265,24 @@
 | Responsibilities  | Collaborators |
 | ------------- | ------------- |
 | Keeps Admin devices ID for authentication |  |
+
+### AdminActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| allows organizers to view events, profiles and view images | EventDetailsDB |
+| Remove Events in the DB| EventDetailsAdapter |
+
+### AdminEventDetails
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Display Events that are in the Database | EventDetailsDB |
+| Remove Events in the DB| EventDetailsAdapter |
+
+### AdminEventsActivity
+| Responsibilities  | Collaborators |
+| ------------- | ------------- |
+| Display Events that are in the Database | EventDetailsDB |
+| Remove Events in the DB| EventDetailsAdapter |
 
 ### DisplayEventsActivity
 | Responsibilities  | Collaborators |
