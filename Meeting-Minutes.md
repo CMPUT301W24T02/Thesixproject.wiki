@@ -5,7 +5,6 @@
 * [Feb28_ProjectPart3.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14486448/Feb28_ProjectPart3.docx)
 * [Mar6_ProjectPart3.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14542978/Mar8_ProjectPart3.1.docx)
 * [Mar20_ProjectPart4.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14858441/Mar20_ProjectPart4.docx)
-* [MeetingMinutesApril.docx (https://github.com/CMPUT301W24T02/Thesixproject/files/14894732/MeetingMinutesApril.docx)
+* [MeetingMinutesApril.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14894732/MeetingMinutesApril.docx)
 * [MeetingMinutesApril3.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14894737/MeetingMinutesApril3.docx)
-*
-[ProjectPart4-Breakdown.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14894740/ProjectPart3-Breakdown.docx)
+* [ProjectPart4-Breakdown.docx](https://github.com/CMPUT301W24T02/Thesixproject/files/14894740/ProjectPart3-Breakdown.docx)
