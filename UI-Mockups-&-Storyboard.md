@@ -13,17 +13,16 @@
 
 ## Organizer Storyboard
 
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/fbfb0f2e-2a22-448a-bdee-30dc92e841da)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/2d2733ac-fb2f-49f5-a31b-8c555a5ced07)
 
 
 ## Attendee Storyboard
 
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/99d6410a-e3d6-413e-be24-0d66793b6648)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/40ca0d8d-1838-4531-b230-730679288312)
 
 
 ## Admin Storyboard
-
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/025f7086-10ee-494b-9cf5-598f3a4e4399)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/28e39136-d6bc-41bf-80b2-5646a54c3459)
 
 
 
