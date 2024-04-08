@@ -1,5 +1,5 @@
 # UI Mockups
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/c2b924f2-beb0-44e5-8b08-f4ea2be1d7de)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/51069ba7-4873-49d3-bf55-e2e1bba3ba20)
 
 # UI Mockup Close-up
 ![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/32a4fe7a-5381-4586-85f5-a2a50586b161)
