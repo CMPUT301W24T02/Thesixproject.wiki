@@ -18,12 +18,12 @@
 
 ## Attendee Storyboard
 
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/abc621c6-2db4-4039-bd4f-9af6d6022101)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/99d6410a-e3d6-413e-be24-0d66793b6648)
 
 
 ## Admin Storyboard
 
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/3b0606fd-dded-4d57-95c8-a1ff2ea7f7c1)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/025f7086-10ee-494b-9cf5-598f3a4e4399)
 
 
 
