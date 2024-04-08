@@ -2,11 +2,13 @@
 ![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/51069ba7-4873-49d3-bf55-e2e1bba3ba20)
 
 # UI Mockup Close-up
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/32a4fe7a-5381-4586-85f5-a2a50586b161)
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/e8e38b2c-943b-4674-9c7d-5c9a3cb21bdf)
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/48e19dff-f7cd-4f08-95d0-35f34fd08b26)
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/fe357da4-34de-42e6-9f01-cc001f38cf39)
-![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/f3e2cd0f-bbda-43fa-afdc-62ad8da3bc07)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/a0b379ac-305f-49e9-9af6-7eee62bcc4f7)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/15b15152-0031-48e9-99d5-cd0ac3d9f017)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/6775d3f7-7120-4758-bf93-7f985f053a8e)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/65d0cad9-daba-4203-8092-ac821a2d6cd4)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/52094024-cd92-4a15-b65b-69a329a1bfbc)
+![image](https://github.com/CMPUT301W24T02/Thesixproject/assets/84299963/9ca6d849-3294-4231-be3e-4fc7c9e20eba)
+
 
 
 # Storyboard
